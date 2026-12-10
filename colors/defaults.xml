@@ -46,4 +46,8 @@
 	<color name="ratingstars">FFF9E606</color>
 	<color name="ratingstarsbg">7FF9E606</color>
 	<color name="ratingstarsnf">BFF9E606</color>
+	<color name="progressbg">FF05F975</color>
+	<color name="progress">FF132257</color>
+	<color name="progressbgnf">7F05F975</color>
+	<color name="progressnf">7F132257</color>
 </colors>

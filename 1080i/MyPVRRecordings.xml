@@ -64,7 +64,7 @@
 						<width>860</width>
 						<height>35</height>
 						<font>font15</font>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Label]</label>
 					</control>
@@ -74,7 +74,7 @@
 						<height>60</height>
 						<font>font14</font>
 						<align>right</align>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Date]</label>
 					</control>
@@ -88,17 +88,17 @@
 				</itemlayout>
 				<focusedlayout height="60" width="1140">
 					<control type="image">
-						<top>32</top>
-						<width>1020</width>
-						<height>30</height>
-						<texture border="1">separator2.png</texture>
-					</control>
-					<control type="image">
 						<width>1020</width>
 						<height>60</height>
 						<texture border="4">listselect_fo.png</texture>
 						<visible>Control.HasFocus(50)</visible>
 						<include>VisibleFadeAnimation</include>
+					</control>
+					<control type="image">
+						<top>32</top>
+						<width>1020</width>
+						<height>30</height>
+						<texture border="1">separator2.png</texture>
 					</control>
 					<control type="image">
 						<left>-15</left>
@@ -114,7 +114,7 @@
 						<width>900</width>
 						<height>35</height>
 						<font>font15</font>
-						<textcolor>white</textcolor>
+						<textcolor>windowlabelfocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Label]</label>
 						<animation effect="fade" start="100" end="70" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(50)">Conditional</animation>
@@ -125,7 +125,7 @@
 						<height>60</height>
 						<font>font14</font>
 						<align>right</align>
-						<textcolor>white</textcolor>
+						<textcolor>windowlabelfocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Date]</label>
 						<animation effect="fade" start="100" end="70" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(50)">Conditional</animation>
@@ -179,7 +179,8 @@
 						<width>360</width>
 						<height>62</height>
 						<font>font24_title</font>
-						<label>[COLOR themecolor]$INFO[ListItem.ChannelName][/COLOR]</label>
+						<textcolor>windowlabel1</textcolor>
+						<label>$INFO[ListItem.ChannelName]</label>
 					</control>
 					<control type="label">
 						<top>20</top>
@@ -188,6 +189,7 @@
 						<height>262</height>
 						<font>font12</font>
 						<wrapmultiline>true</wrapmultiline>
+						<textcolor>windowlabel1</textcolor>
 						<label>$INFO[ListItem.Date][CR][CR]$INFO[ListItem.Duration(mins)]</label>
 					</control>
 				</control>
@@ -215,19 +217,22 @@
 							<width>700</width>
 							<height>40</height>
 							<font>font24_title</font>
-							<label>[B][COLOR themecolor]$INFO[Container(50).ListItem.Title][/COLOR][/B]</label>
+							<textcolor>windowlabel1</textcolor>
+							<label>[B]$INFO[Container(50).ListItem.Title][/B]</label>
 						</control>
 						<control type="label">
 							<width>700</width>
 							<height>34</height>
-							<label>[COLOR themecolor]$INFO[Container(50).ListItem.PlotOutline][/COLOR]</label>
+							<textcolor>windowlabel1</textcolor>
+							<label>$INFO[Container(50).ListItem.PlotOutline]</label>
 							<font>font12</font>
 							<visible>!String.IsEmpty(Container(50).ListItem.PlotOutline)</visible>
 						</control>
 						<control type="label">
 							<width>700</width>
 							<height>34</height>
-							<label>[COLOR themecolor]$LOCALIZE[515]: [/COLOR]$INFO[Container(50).ListItem.Genre]</label>
+							<textcolor>windowlabel1</textcolor>
+							<label>[COLOR windowlabel3]$LOCALIZE[515]: [/COLOR]$INFO[Container(50).ListItem.Genre]</label>
 							<font>font12</font>
 						</control>
 						<control type="textbox">
@@ -236,6 +241,7 @@
 							<align>justify</align>
 							<label>$INFO[Container(50).ListItem.Plot]</label>
 							<font>font13</font>
+							<textcolor>windowlabel1</textcolor>
 						</control>
 					</control>
 				</control>
@@ -264,7 +270,7 @@
 					<control type="label">
 						<width>740</width>
 						<height>50</height>
-						<label>[COLOR themecolor]$LOCALIZE[19076] ($INFO[Container(5000).NumItems] $LOCALIZE[31025])[/COLOR]</label>
+						<label>[COLOR windowlabel1]$LOCALIZE[19076] ($INFO[Container(5000).NumItems] $LOCALIZE[31025])[/COLOR]</label>
 						<font>font16</font>
 					</control>
 					<control type="group">
@@ -279,7 +285,8 @@
 									<left>10</left>
 									<height>50</height>
 									<width>580</width>
-									<label>[COLOR themecolor]$INFO[ListItem.Duration(mins)][/COLOR]  -  $INFO[ListItem.Label]</label>
+									<textcolor>windowlabel1</textcolor>
+									<label>$INFO[ListItem.Duration(mins)]  -  $INFO[ListItem.Label]</label>
 									<font>font12</font>
 								</control>
 							</focusedlayout>
@@ -288,7 +295,8 @@
 									<left>10</left>
 									<height>50</height>
 									<width>580</width>
-									<label>[COLOR themecolor]$INFO[ListItem.Duration(mins)][/COLOR]  -  $INFO[ListItem.Label]</label>
+									<textcolor>windowlabel1</textcolor>
+									<label>$INFO[ListItem.Duration(mins)]  -  $INFO[ListItem.Label]</label>
 									<font>font12</font>
 								</control>
 							</itemlayout>
@@ -306,8 +314,8 @@
 				<onright>SetProperty(MediaMenu,True,home)</onright>
 				<onright>SetFocus(9050)</onright>
 				<texturesliderbackground />
-				<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
-				<texturesliderbarfocus border="1">scrollbar/texturesliderbar2.png</texturesliderbarfocus>
+				<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+				<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 				<showonepage>false</showonepage>
 				<orientation>vertical</orientation>
 			</control>
@@ -334,7 +342,7 @@
 						<top>50</top>
 						<width>700</width>
 						<height>20</height>
-						<label>[COLOR themecolor]$INFO[PVR.backenddiskspace][/COLOR]</label>
+						<label>[COLOR windowlabel1]$INFO[PVR.backenddiskspace][/COLOR]</label>
 						<align>center</align>
 						<font>font13</font>
 					</control>
@@ -345,8 +353,8 @@
 						<width>660</width>
 						<height>18</height>>
 						<info>PVR.backenddiskspaceprogr</info>
-						<midtexture colordiffuse="themecolor">new_pvr/texturebg_white.png</midtexture>
-						<texturebg colordiffuse="themecolor" border="3,0,3,0">new_pvr/texturebg_border_white.png</texturebg>
+						<midtexture colordiffuse="progress">new_pvr/texturebg_white.png</midtexture>
+						<texturebg colordiffuse="progress" border="3,0,3,0">new_pvr/texturebg_border_white.png</texturebg>
 						<visible>!IntegerGreaterThan(PVR.backenddiskspaceprogr,100)</visible>
 					</control>
 				</control>

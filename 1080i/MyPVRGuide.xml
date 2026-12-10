@@ -51,7 +51,7 @@
 							<height>90</height>
 							<font>font15</font>
 							<textoffsetx>15</textoffsetx>
-							<textcolor>grey2</textcolor>
+							<textcolor>windowlabelnofocus</textcolor>
 							<selectedcolor>selected</selectedcolor>
 							<label>$INFO[ListItem.ChannelName]</label>
 						</control>
@@ -61,7 +61,7 @@
 							<height>90</height>
 							<font>font15</font>
 							<textoffsetx>15</textoffsetx>
-							<textcolor>grey2</textcolor>
+							<textcolor>windowlabelnofocus</textcolor>
 							<selectedcolor>selected</selectedcolor>
 							<label>$INFO[ListItem.Label]</label>
 						</control>
@@ -108,6 +108,13 @@
 					</itemlayout>
 					<focusedlayout height="90">
 						<control type="image">
+							<width>356</width>
+							<height>90</height>
+							<texture border="4">listselect_fo.png</texture>
+							<visible>Control.HasFocus(11)</visible>
+							<include>VisibleFadeAnimation</include>
+						</control>
+						<control type="image">
 							<top>30</top>
 							<width>356</width>
 							<height>60</height>
@@ -119,13 +126,6 @@
 							<width>1316</width>
 							<height>60</height>
 							<texture border="1">separator2.png</texture>
-						</control>
-						<control type="image">
-							<width>356</width>
-							<height>90</height>
-							<texture border="4">listselect_fo.png</texture>
-							<visible>Control.HasFocus(11)</visible>
-							<include>VisibleFadeAnimation</include>
 						</control>
 						<control type="image">
 							<left>440</left>

@@ -73,7 +73,7 @@
 								<height>60</height>
 								<font>font14</font>
 								<textoffsetx>15</textoffsetx>
-								<textcolor>grey2</textcolor>
+								<textcolor>white2</textcolor>
 								<selectedcolor>selected</selectedcolor>
 								<info>ListItem.Label</info>
 							</control>
@@ -82,20 +82,21 @@
 							<control type="image">
 								<width>495</width>
 								<height>60</height>
-								<texture border="1">separator2.png</texture>
+								<texture border="4" colordiffuse="dialogbuttonfocus">listselect_fo.png</texture>
+								<visible>Control.HasFocus(13)</visible>
+								<include>VisibleFadeAnimation</include>
 							</control>
 							<control type="image">
 								<width>495</width>
 								<height>60</height>
-								<texture border="4">listselect_fo.png</texture>
-								<visible>Control.HasFocus(13)</visible>
-								<include>VisibleFadeAnimation</include>
+								<texture border="1">separator2.png</texture>
 							</control>
 							<control type="label">
 								<width>495</width>
 								<height>60</height>
 								<font>font14</font>
 								<textoffsetx>15</textoffsetx>
+								<textcolor>white</textcolor>
 								<selectedcolor>selected</selectedcolor>
 								<info>ListItem.Label</info>
 								<animation effect="fade" start="100" end="70" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(13)">Conditional</animation>
@@ -108,8 +109,8 @@
 						<width>8</width>
 						<height>540</height>
 						<texturesliderbackground />
-						<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
-						<texturesliderbarfocus border="1">scrollbar/texturesliderbar2.png</texturesliderbarfocus>
+						<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+						<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 						<onleft>13</onleft>
 						<onright>11</onright>
 						<ondown>73</ondown>
@@ -154,7 +155,7 @@
 								<height>60</height>
 								<font>font14</font>
 								<textoffsetx>15</textoffsetx>
-								<textcolor>grey2</textcolor>
+								<textcolor>white2</textcolor>
 								<selectedcolor>selected</selectedcolor>
 								<info>ListItem.Label</info>
 							</control>
@@ -163,20 +164,21 @@
 							<control type="image">
 								<width>495</width>
 								<height>60</height>
-								<texture border="1">separator2.png</texture>
+								<texture border="4" colordiffuse="dialogbuttonfocus">listselect_fo.png</texture>
+								<visible>Control.HasFocus(11)</visible>
+								<include>VisibleFadeAnimation</include>
 							</control>
 							<control type="image">
 								<width>495</width>
 								<height>60</height>
-								<texture border="4">listselect_fo.png</texture>
-								<visible>Control.HasFocus(11)</visible>
-								<include>VisibleFadeAnimation</include>
+								<texture border="1">separator2.png</texture>
 							</control>
 							<control type="label">
 								<width>495</width>
 								<height>60</height>
 								<font>font14</font>
 								<textoffsetx>15</textoffsetx>
+								<textcolor>white</textcolor>
 								<selectedcolor>selected</selectedcolor>
 								<info>ListItem.Label</info>
 								<animation effect="fade" start="100" end="70" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(11)">Conditional</animation>
@@ -189,8 +191,8 @@
 						<width>8</width>
 						<height>540</height>
 						<texturesliderbackground />
-						<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
-						<texturesliderbarfocus border="1">scrollbar/texturesliderbar2.png</texturesliderbarfocus>
+						<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+						<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 						<onleft>11</onleft>
 						<onright>12</onright>
 						<ondown>71</ondown>
@@ -235,7 +237,7 @@
 								<height>60</height>
 								<font>font14</font>
 								<textoffsetx>15</textoffsetx>
-								<textcolor>grey2</textcolor>
+								<textcolor>white2</textcolor>
 								<selectedcolor>selected</selectedcolor>
 								<info>ListItem.Label</info>
 							</control>
@@ -244,14 +246,14 @@
 							<control type="image">
 								<width>495</width>
 								<height>60</height>
-								<texture border="1">separator2.png</texture>
+								<texture border="4" colordiffuse="dialogbuttonfocus">listselect_fo.png</texture>
+								<visible>Control.HasFocus(12)</visible>
+								<include>VisibleFadeAnimation</include>
 							</control>
 							<control type="image">
 								<width>495</width>
 								<height>60</height>
-								<texture border="4">listselect_fo.png</texture>
-								<visible>Control.HasFocus(12)</visible>
-								<include>VisibleFadeAnimation</include>
+								<texture border="1">separator2.png</texture>
 							</control>
 							<control type="label">
 								<width>495</width>
@@ -259,6 +261,7 @@
 								<font>font14</font>
 								<textoffsetx>15</textoffsetx>
 								<selectedcolor>selected</selectedcolor>
+								<textcolor>white</textcolor>
 								<info>ListItem.Label</info>
 								<animation effect="fade" start="100" end="70" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(12)">Conditional</animation>
 							</control>
@@ -270,8 +273,8 @@
 						<width>8</width>
 						<height>540</height>
 						<texturesliderbackground />
-						<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
-						<texturesliderbarfocus border="1">scrollbar/texturesliderbar2.png</texturesliderbarfocus>
+						<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+						<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 						<onleft>12</onleft>
 						<onright>26</onright>
 						<ondown>72</ondown>
@@ -285,13 +288,6 @@
 			<control type="group">
 				<left>1562</left>
 				<top>88</top>
-				<control type="image">
-					<left>-1</left>
-					<top>-2</top>
-					<width>312</width>
-					<height>542</height>
-					<texture border="5">dialogs/default/inner.png</texture>
-				</control>
 				<control type="grouplist" id="9000">
 					<onleft>72</onleft>
 					<onright>13</onright>
@@ -301,21 +297,25 @@
 						<description>OK</description>
 						<width>310</width>
 						<label>186</label>
+						<include>DialogButton</include>
 					</control>
 					<control type="button" id="26">
 						<description>Add Group</description>
 						<width>310</width>
 						<label>31503</label>
+						<include>DialogButton</include>
 					</control>
 					<control type="button" id="27">
 						<description>Rename Group</description>
 						<width>310</width>
 						<label>31504</label>
+						<include>DialogButton</include>
 					</control>
 					<control type="button" id="28">
 						<description>Delete Group</description>
 						<width>310</width>
 						<label>31505</label>
+						<include>DialogButton</include>
 					</control>
 				</control>
 			</control>

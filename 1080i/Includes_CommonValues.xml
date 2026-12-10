@@ -294,4 +294,10 @@
 		<textcolor>grey2</textcolor>
 		<focusedcolor>white</focusedcolor>
 	</include>
+	<include name="DialogListButton">
+		<!-- Dialog view button when displayed in a list like view -->
+		<textcolor>white2</textcolor>
+		<focusedcolor>white</focusedcolor>
+		<texturefocus border="1" colordiffuse="dialogbuttonfocus">listselect_fo.png</texturefocus>
+	</include>
 </includes>

@@ -41,7 +41,7 @@
 						<width>130</width>
 						<height>60</height>
 						<font>font15</font>
-						<textcolor>white</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.StartTime]</label>
 					</control>
@@ -51,7 +51,7 @@
 						<height>60</height>
 						<font>font15</font>
 						<textoffsetx>15</textoffsetx>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Label]</label>
 						<animation effect="slide" start="0,0" end="40,0" time="0" tween="sine" easing="in" condition="[ListItem.HasTimer | ListItem.IsRecording]">Conditional</animation>
@@ -87,24 +87,24 @@
 				</itemlayout>
 				<focusedlayout height="120">
 					<control type="image">
-						<top>60</top>
-						<width>937</width>
-						<height>60</height>
-						<texture border="1">separator2.png</texture>
-					</control>
-					<control type="image">
 						<width>937</width>
 						<height>120</height>
 						<texture border="4">listselect_fo.png</texture>
 						<visible>Control.HasFocus(11)</visible>
 						<include>VisibleFadeAnimation</include>
 					</control>
+					<control type="image">
+						<top>60</top>
+						<width>937</width>
+						<height>60</height>
+						<texture border="1">separator2.png</texture>
+					</control>
 					<control type="label">
 						<left>10</left>
 						<width>130</width>
 						<height>60</height>
 						<font>font15</font>
-						<textcolor>white</textcolor>
+						<textcolor>windowlabelfocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.StartTime]</label>
 					</control>
@@ -114,7 +114,7 @@
 						<height>60</height>
 						<font>font15</font>
 						<textoffsetx>15</textoffsetx>
-						<textcolor>white</textcolor>
+						<textcolor>windowlabelfocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Label]</label>
 						<animation effect="slide" start="0,0" end="40,0" time="0" tween="sine" easing="in" condition="[ListItem.HasTimer | ListItem.IsRecording]">Conditional</animation>
@@ -126,7 +126,7 @@
 						<font>font11</font>
 						<align>right</align>
 						<textoffsetx>0</textoffsetx>
-						<textcolor>white2</textcolor>
+						<textcolor>windowlabel2focus</textcolor>
 						<label>$INFO[ListItem.StartDate]</label>
 					</control>
 					<control type="label">
@@ -136,7 +136,7 @@
 						<height>60</height>
 						<font>font14</font>
 						<textoffsetx>15</textoffsetx>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelinfofocus</textcolor>
 						<label>$INFO[ListItem.Plot]</label>
 					</control>
 					<control type="group">
@@ -174,8 +174,8 @@
 				<height>990</height>
 				<showonepage>false</showonepage>
 				<texturesliderbackground />
-				<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
-				<texturesliderbarfocus border="1">scrollbar/texturesliderbar2.png</texturesliderbarfocus>
+				<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+				<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 				<onleft>11</onleft>
 				<onright>11</onright>
 				<ondown>61</ondown>

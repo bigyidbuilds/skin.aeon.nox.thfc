@@ -86,7 +86,7 @@
 						<width>502</width>
 						<height>60</height>
 						<font>font14</font>
-						<textcolor>grey2</textcolor>
+						<textcolor>dialoglabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Property(Number),(,) - ]$INFO[ListItem.Property(Name)]</label>
 						<visible>ListItem.Property(ActiveChannel)</visible>
@@ -96,7 +96,7 @@
 						<width>502</width>
 						<height>60</height>
 						<font>font14</font>
-						<textcolor>grey3</textcolor>
+						<textcolor>dialoglabel2nofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Property(Number),(,) - ]$INFO[ListItem.Property(Name)]</label>
 						<visible>!ListItem.Property(ActiveChannel)</visible>
@@ -112,17 +112,17 @@
 				</itemlayout>
 				<focusedlayout height="100" width="630">
 					<control type="image">
+						<width>630</width>
+						<height>100</height>
+						<texture border="5"colordiffuse="dialogbuttonfocus">listselect_fo.png</texture>
+						<visible>Control.HasFocus(20)</visible>
+						<include>VisibleFadeAnimation</include>
+					</control>
+					<control type="image">
 						<top>40</top>
 						<width>630</width>
 						<height>60</height>
 						<texture border="1">separator2.png</texture>
-					</control>
-					<control type="image">
-						<width>630</width>
-						<height>100</height>
-						<texture border="5">listselect_fo.png</texture>
-						<visible>Control.HasFocus(20)</visible>
-						<include>VisibleFadeAnimation</include>
 					</control>
 					<control type="image">
 						<left>8</left>
@@ -147,6 +147,7 @@
 						<height>60</height>
 						<font>font14</font>
 						<selectedcolor>selected</selectedcolor>
+						<textcolor>dialoglabelfocus</textcolor>
 						<label>$INFO[ListItem.Property(Number),(,) - ]$INFO[ListItem.Property(Name)]</label>
 						<visible>ListItem.Property(ActiveChannel)</visible>
 					</control>
@@ -156,6 +157,7 @@
 						<height>60</height>
 						<font>font14</font>
 						<selectedcolor>selected</selectedcolor>
+						<textcolor>dialoglabel2focus</textcolor>
 						<label>$INFO[ListItem.Property(Number),(,) - ]$INFO[ListItem.Property(Name)]</label>
 						<visible>!ListItem.Property(ActiveChannel)</visible>
 					</control>
@@ -173,7 +175,7 @@
 						<width>615</width>
 						<height>50</height>
 						<font>font13</font>
-						<textcolor>grey2</textcolor>
+						<textcolor>dialoglabelfocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$LOCALIZE[19210]: $INFO[ListItem.Property(ClientName)]</label>
 					</control>
@@ -219,31 +221,37 @@
 					<description>Channel activated</description>
 					<width>570</width>
 					<label>19074</label>
+					<include>DialogListButton</include>
 				</control>
 				<control type="edit" id="8">
 					<description>Channel name</description>
 					<width>570</width>
 					<label>19201</label>
+					<include>DialogListButton</include>
 				</control>
 				<control type="button" id="9">
 					<description>Channel logo Button</description>
 					<width>570</width>
 					<label>19202</label>
+					<include>DialogListButton</include>
 				</control>
 				<control type="radiobutton" id="12">
 					<description>EPG activated</description>
 					<width>570</width>
 					<label>19206</label>
+					<include>DialogListButton</include>
 				</control>
 				<control type="spincontrolex" id="13">
 					<description>EPG source</description>
 					<width>570</width>
 					<label>19200</label>
+					<include>DialogListButton</include>
 				</control>
 				<control type="radiobutton" id="14">
 					<description>Parental locked</description>
 					<width>570</width>
 					<label>19267</label>
+					<include>DialogListButton</include>
 				</control>
 				<control type="label" id="200">
 					<description>channel options Header</description>
@@ -258,6 +266,7 @@
 					<description>Group Manager Button</description>
 					<width>570</width>
 					<label>19205</label>
+					<include>DialogListButton</include>
 				</control>
 				<control type="togglebutton" id="34">
 					<description>TV/Radio Button</description>
@@ -265,11 +274,13 @@
 					<label>19024</label>
 					<altlabel>19023</altlabel>
 					<usealttexture>!String.IsEmpty(Window.Property(IsRadio))</usealttexture>
+					<include>DialogListButton</include>
 				</control>
 				<control type="button" id="31">
 					<description>New channel Button</description>
 					<width>570</width>
 					<label>19204</label>
+					<include>DialogListButton</include>
 				</control>
 			</control>
 			<control type="image" id="10">
@@ -286,13 +297,6 @@
 		<control type="group">
 			<left>1262</left>
 			<top>88</top>
-			<control type="image">
-				<left>-1</left>
-				<top>-2</top>
-				<width>312</width>
-				<height>762</height>
-				<texture border="5">dialogs/default/inner.png</texture>
-			</control>
 			<control type="grouplist" id="9001">
 				<onup>9001</onup>
 				<onleft>9002</onleft>
@@ -302,16 +306,19 @@
 					<description>Ok Button</description>
 					<width>310</width>
 					<label>186</label>
+					<include>DialogButton</include>
 				</control>
 				<control type="button" id="5">
 					<description>Apply changes Button</description>
 					<width>310</width>
 					<label>14070</label>
+					<include>DialogButton</include>
 				</control>
 				<control type="button" id="6">
 					<description>Clear Button</description>
 					<width>310</width>
 					<label>222</label>
+					<include>DialogButton</include>
 				</control>
 			</control>
 		</control>

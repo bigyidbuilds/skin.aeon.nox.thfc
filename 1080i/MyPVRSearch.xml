@@ -65,7 +65,7 @@
 						<width>960</width>
 						<height>70</height>
 						<font>font30</font>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Label]</label>
 					</control>
@@ -75,7 +75,7 @@
 						<width>950</width>
 						<height>60</height>
 						<font>font15</font>
-						<textcolor>grey3</textcolor>
+						<textcolor>windowlabelinfonofcus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Plot]</label>
 					</control>
@@ -85,7 +85,7 @@
 						<height>120</height>
 						<font>font15</font>
 						<align>right</align>
-						<textcolor>grey3</textcolor>
+						<textcolor>windowlabel2nofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Label2][CR]$INFO[ListItem.StartTime]</label>
 					</control>
@@ -128,17 +128,17 @@
 				</itemlayout>
 				<focusedlayout height="120" width="1140">
 					<control type="image">
-						<top>62</top>
-						<width>1140</width>
-						<height>60</height>
-						<texture border="1">separator2.png</texture>
-					</control>
-					<control type="image">
 						<width>1140</width>
 						<height>120</height>
 						<texture border="4">listselect_fo.png</texture>
 						<visible>Control.HasFocus(50)</visible>
 						<include>VisibleFadeAnimation</include>
+					</control>
+					<control type="image">
+						<top>62</top>
+						<width>1140</width>
+						<height>60</height>
+						<texture border="1">separator2.png</texture>
 					</control>
 					<control type="image">
 						<left>15</left>
@@ -153,6 +153,7 @@
 						<width>950</width>
 						<height>70</height>
 						<font>font30</font>
+						<textcolor>windowlabelfocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Label]</label>
 					</control>
@@ -162,6 +163,7 @@
 						<width>950</width>
 						<height>60</height>
 						<font>font15</font>
+						<textcolor>windowlabelinfofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Plot]</label>
 					</control>
@@ -171,6 +173,7 @@
 						<height>120</height>
 						<font>font15</font>
 						<align>right</align>
+						<textcolor>windowlabel2focus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Label2][CR]$INFO[ListItem.StartTime]</label>
 					</control>
@@ -220,8 +223,8 @@
 				<onright>SetProperty(MediaMenu,True,home)</onright>
 				<onright>SetFocus(9050)</onright>
 				<texturesliderbackground />
-				<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
-				<texturesliderbarfocus border="1">scrollbar/texturesliderbar2.png</texturesliderbarfocus>
+				<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+				<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 				<showonepage>false</showonepage>
 				<orientation>vertical</orientation>
 			</control>

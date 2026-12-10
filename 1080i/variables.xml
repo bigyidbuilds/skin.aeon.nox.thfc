@@ -896,4 +896,11 @@
 		<value condition="Control.HasFocus(30)">$LOCALIZE[10045]</value>
 		<value condition="Control.HasFocus(20)">$LOCALIZE[10047]</value>
 	</variable>
+	<variable name="VideoManagerPosterVar">
+		<value condition="!String.IsEmpty(Container(50).ListItem.Art(poster))">$INFO[Container(50).ListItem.Art(poster)]</value>
+		<value condition="!String.IsEmpty(Container(50).ListItem.Art(thumb))">$INFO[Container(50).ListItem.Art(thumb)]</value>
+		<value condition="String.IsEmpty(Container(50).ListItem.Art(thumb))">DefaultMovies.png</value>
+		<value condition="!String.IsEmpty(Listitem.Art(poster))">$INFO[ListItem.Art(poster)]</value>
+		<value>$INFO[ListItem.Art(thumb)]</value>
+	</variable>
 </includes>

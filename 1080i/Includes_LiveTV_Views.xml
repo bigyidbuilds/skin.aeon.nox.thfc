@@ -54,7 +54,7 @@
 						<height>60</height>
 						<font>font15</font>
 						<align>center</align>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>[B]$INFO[ListItem.ChannelNumberLabel][/B]</label>
 					</control>
@@ -64,7 +64,7 @@
 						<height>60</height>
 						<font>font15</font>
 						<textoffsetx>15</textoffsetx>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.ChannelName]</label>
 						<visible>String.IsEmpty(ListItem.Icon) | String.IsEmpty(Skin.String(LiveTV.EpgViewChannels))</visible>
@@ -75,7 +75,7 @@
 						<height>60</height>
 						<font>font15</font>
 						<textoffsetx>15</textoffsetx>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.ChannelName]</label>
 						<visible>String.IsEqual(Skin.String(LiveTV.EpgViewChannels),2) + !String.IsEmpty(ListItem.Icon)</visible>
@@ -103,21 +103,22 @@
 				</channellayout>
 				<focusedchannellayout height="60" width="440">
 					<control type="image">
+						<width>440</width>
+						<height>60</height>
+						<texture border="4">listselect_fo.png</texture>
+					</control>
+					<control type="image">
 						<posy>0</posy>
 						<width>440</width>
 						<height>60</height>
 						<texture border="1">separator2.png</texture>
-					</control>
-					<control type="image">
-						<width>440</width>
-						<height>60</height>
-						<texture border="4">listselect_fo.png</texture>
 					</control>
 					<control type="label">
 						<width>75</width>
 						<height>60</height>
 						<font>font15</font>
 						<align>center</align>
+						<textcolor>windowlabelfocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>[B]$INFO[ListItem.ChannelNumberLabel][/B]</label>
 					</control>
@@ -127,6 +128,7 @@
 						<height>60</height>
 						<font>font15</font>
 						<textoffsetx>15</textoffsetx>
+						<textcolor>windowlabelfocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.ChannelName]</label>
 						<visible>String.IsEmpty(Skin.String(LiveTV.EpgViewChannels)) | String.IsEmpty(ListItem.Icon)</visible>
@@ -137,6 +139,7 @@
 						<height>60</height>
 						<font>font15</font>
 						<textoffsetx>15</textoffsetx>
+						<textcolor>windowlabelfocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.ChannelName]</label>
 						<visible>String.IsEqual(Skin.String(LiveTV.EpgViewChannels),2) + !String.IsEmpty(ListItem.Icon)</visible>
@@ -212,7 +215,7 @@
 						<height>60</height>
 						<font>font15</font>
 						<textoffsetx>15</textoffsetx>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.Label]</label>
 						<animation effect="slide" start="0,0" end="40,0" time="0" tween="sine" easing="in" condition="[ListItem.HasTimer | ListItem.IsRecording]">Conditional</animation>
@@ -253,6 +256,7 @@
 						<font>font15</font>
 						<textoffsetx>15</textoffsetx>
 						<selectedcolor>selected</selectedcolor>
+						<textcolor>windowlabelfocus</textcolor>
 						<label>$INFO[ListItem.Label]</label>
 						<animation effect="slide" start="0,0" end="40,0" time="0" tween="sine" easing="in" condition="[ListItem.HasTimer | ListItem.IsRecording]">Conditional</animation>
 					</control>
@@ -310,7 +314,7 @@
 					<width>1316</width>
 					<height>30</height>
 					<font>font15</font>
-					<textcolor>grey2</textcolor>
+					<textcolor>windowlabel1</textcolor>
 					<textoffsetx>15</textoffsetx>
 					<label>[COLOR labelheader]$INFO[ListItem.StartTime]$INFO[ListItem.EndTime, - ,: ][/COLOR]$INFO[ListItem.Title]     $INFO[ListItem.Genre,[COLOR labelheader]$LOCALIZE[515]:[/COLOR] ,]</label>
 				</control>
@@ -321,6 +325,7 @@
 					<width>1286</width>
 					<height>200</height>
 					<font>font15_textbox</font>
+					<textcolor>windowlabel1</textcolor>
 					<autoscroll time="3000" delay="4000" repeat="5000">true</autoscroll>
 					<visible>![String.StartsWith(ListItem.PlotOutline,"http://") | String.StartsWith(ListItem.PlotOutline,"https://")]</visible>
 				</control>
@@ -330,6 +335,7 @@
 					<width>985</width>
 					<height>200</height>
 					<font>font15_textbox</font>
+					<textcolor>windowlabel1</textcolor>
 					<label>$INFO[ListItem.Plot]</label>
 					<autoscroll time="3000" delay="4000" repeat="5000">true</autoscroll>
 					<visible>[String.StartsWith(ListItem.PlotOutline,"http://") | String.StartsWith(ListItem.PlotOutline,"https://")]</visible>
@@ -400,7 +406,7 @@
 						<width>60</width>
 						<height>55</height>
 						<font>font14</font>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.ChannelNumberLabel]</label>
 					</control>
@@ -410,7 +416,7 @@
 						<height>55</height>
 						<font>font14</font>
 						<textoffsetx>15</textoffsetx>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabelnofocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.ChannelName]</label>
 						<visible>String.IsEqual(Skin.String(LiveTV.EpgViewChannels),2) + !String.IsEmpty(ListItem.Icon)</visible>
@@ -448,6 +454,7 @@
 						<height>55</height>
 						<font>font14</font>
 						<selectedcolor>selected</selectedcolor>
+						<textcolor>windowlabelfocus</textcolor>
 						<label>$INFO[ListItem.ChannelNumberLabel]</label>
 					</control>
 					<control type="label">
@@ -456,6 +463,7 @@
 						<height>55</height>
 						<font>font14</font>
 						<textoffsetx>15</textoffsetx>
+						<textcolor>windowlabelfocus</textcolor>
 						<selectedcolor>selected</selectedcolor>
 						<label>$INFO[ListItem.ChannelName]</label>
 						<visible>String.IsEqual(Skin.String(LiveTV.EpgViewChannels),2) + !String.IsEmpty(ListItem.Icon)</visible>
@@ -598,7 +606,7 @@
 					<width>360</width>
 					<height>30</height>
 					<font>font13</font>
-					<textcolor>white</textcolor>
+					<textcolor>windowlabel1</textcolor>
 					<label>$INFO[ListItem.Title]</label>
 				</control>
 				<control type="label">
@@ -614,7 +622,7 @@
 					<width>360</width>
 					<height>215</height>
 					<font>font12</font>
-					<textcolor>grey</textcolor>
+					<textcolor>windowlabel1</textcolor>
 					<autoscroll time="3000" delay="4000" repeat="5000">true</autoscroll>
 					<label>$INFO[ListItem.Plot]</label>
 				</control>
@@ -627,7 +635,7 @@
 		<control type="image">
 			<width>1800</width>
 			<height>1000</height>
-			<texture border="40,100,40,100" colordiffuse="F2FFFFFF">dialog_back.png</texture>
+			<texture border="40">dialogs/default/bg.png</texture>
 		</control>
 		<control type="label">
 			<left>100</left>
@@ -635,6 +643,7 @@
 			<width>690</width>
 			<height>30</height>
 			<font>font13</font>
+			<textcolor>labelheader</textcolor>
 			<label>$LOCALIZE[19023] - $INFO[VideoPlayer.ChannelGroup]</label>
 		</control>
 		<control type="label">
@@ -644,6 +653,7 @@
 			<width>550</width>
 			<font>font13</font>
 			<align>right</align>
+			<textcolor>label</textcolor>
 			<label>$INFO[System.Date(DDD)], $INFO[System.Date(dd.mm.yyyy)] ՠ$INFO[System.Time(hh:mm xx)]</label>
 		</control>
 		<control type="image">
@@ -652,7 +662,7 @@
 			<width>24</width>
 			<height>24</height>
 			<aspectratio>keep</aspectratio>
-			<texture colordiffuse="white">arrowright.png</texture>
+			<texture colordiffuse="dialogbuttonfocus">arrowright.png</texture>
 		</control>
 		<control type="image">
 			<left>40</left>
@@ -660,7 +670,7 @@
 			<width>24</width>
 			<height>24</height>
 			<aspectratio>keep</aspectratio>
-			<texture flipx="true" colordiffuse="white">arrowright.png</texture>
+			<texture flipx="true" colordiffuse="dialogbuttonfocus">arrowright.png</texture>
 		</control>
 		<control type="group">
 			<left>30</left>
@@ -684,8 +694,8 @@
 						<width>55</width>
 						<height>61</height>
 						<align>right</align>
-						<textcolor>white</textcolor>
-						<selectedcolor>themecolor</selectedcolor>
+						<textcolor>windowlabelnofocus</textcolor>
+						<selectedcolor>selected</selectedcolor>
 						<font>font14_textbox</font>
 						<label>[B]$INFO[ListItem.ChannelNumberLabel][/B]</label>
 					</control>
@@ -696,17 +706,17 @@
 						<height>12</height>
 						<info>ListItem.Progress</info>
 						<visible>!String.IsEqual(ListItem.Title,)</visible>
-						<midtexture colordiffuse="themecolor">new_pvr/texturebg_white.png</midtexture>
-						<texturebg border="3,0,3,0" colordiffuse="themecolor">new_pvr/texturebg_border_white.png</texturebg>
+						<midtexture colordiffuse="progressnf">new_pvr/texturebg_white.png</midtexture>
+						<texturebg border="3,0,3,0" colordiffuse="progressnf">new_pvr/texturebg_border_white.png</texturebg>
 					</control>
 					<control type="label">
 						<left>165</left>
-						<textcolor>themecolor</textcolor>
-						<selectedcolor>themecolor</selectedcolor>
+						<textcolor>windowlabelnofocus</textcolor>
+						<selectedcolor>selected</selectedcolor>
 						<font>font14_textbox</font>
 						<width>700</width>
 						<height>61</height>
-						<label>[B][COLOR white]$INFO[ListItem.Label][/COLOR][/B] $INFO[ListItem.Title, ]</label>
+						<label>[B]$INFO[ListItem.Label][/B] $INFO[ListItem.Title, ]</label>
 					</control>
 					<control type="image">
 						<animation effect="fade" start="100" end="40" time="1200" pulse="true" condition="true">conditional</animation>
@@ -732,15 +742,20 @@
 						<left>1</left>
 						<width>970</width>
 						<height>61</height>
-						<texture border="4">new_pvr/listselect_fo.png</texture>
-						<colordiffuse>themecolor</colordiffuse>
+						<texture border="4">listselect_fo.png</texture>
+						<!-- <colordiffuse>themecolor</colordiffuse> -->
+					</control>
+					<control type="image">
+						<width>975</width>
+						<height>61</height>
+						<texture>separator2.png</texture>
 					</control>
 					<control type="label">
 						<width>55</width>
 						<height>61</height>
 						<align>right</align>
-						<textcolor>white</textcolor>
-						<selectedcolor>white</selectedcolor>
+						<textcolor>windowlabelfocus</textcolor>
+						<selectedcolor>selected</selectedcolor>
 						<font>font14_textbox</font>
 						<label>[B]$INFO[ListItem.ChannelNumberLabel][/B]</label>
 					</control>
@@ -751,13 +766,13 @@
 						<height>12</height>
 						<info>ListItem.Progress</info>
 						<visible>!String.IsEqual(ListItem.Title,)</visible>
-						<midtexture>new_pvr/texturebg_white.png</midtexture>
-						<texturebg border="3,0,3,0">new_pvr/texturebg_border_white.png</texturebg>
+						<midtexture colordiffuse="progress">new_pvr/texturebg_white.png</midtexture>
+						<texturebg border="3,0,3,0" colordiffuse="progress">new_pvr/texturebg_border_white.png</texturebg>
 					</control>
 					<control type="label">
 						<left>165</left>
-						<textcolor>white</textcolor>
-						<selectedcolor>white</selectedcolor>
+						<textcolor>windowlabelfocus</textcolor>
+						<selectedcolor>selected</selectedcolor>
 						<font>font14_textbox</font>
 						<width>700</width>
 						<height>61</height>
@@ -795,7 +810,7 @@
 					<height>40</height>
 					<width>460</width>
 					<font>font52_bold</font>
-					<textcolor>themecolor</textcolor>
+					<textcolor>windowlabel1</textcolor>
 					<label>$INFO[Container(11).ListItem.Label]</label>
 				</control>
 				<control type="image">
@@ -815,7 +830,7 @@
 						<height>50</height>
 						<width>460</width>
 						<font>font28_bold</font>
-						<textcolor>grey</textcolor>
+						<textcolor>windowlabel1</textcolor>
 						<label>$INFO[Container(11).ListItem.StartTime]</label>
 					</control>
 					<control type="label">
@@ -824,7 +839,7 @@
 						<left>355</left>
 						<width>100</width>
 						<font>font28_bold</font>
-						<textcolor>grey2</textcolor>
+						<textcolor>windowlabel1</textcolor>
 						<align>right</align>
 						<label>- $INFO[Container(11).ListItem.EndTime]</label>
 					</control>
@@ -832,8 +847,8 @@
 						<width>460</width>
 						<height>16</height>
 						<info>Container(11).ListItem.Progress</info>
-						<midtexture border="2" colordiffuse="themecolor">new_pvr/texturebg_white.png</midtexture>
-						<texturebg border="3,0,3,0" colordiffuse="themecolor">new_pvr/texturebg_border_white.png</texturebg>
+						<midtexture border="2" colordiffuse="progress">new_pvr/texturebg_white.png</midtexture>
+						<texturebg border="3,0,3,0" colordiffuse="progress">new_pvr/texturebg_border_white.png</texturebg>
 					</control>
 				</control>
 				<control type="label">
@@ -842,7 +857,7 @@
 					<width>720</width>
 					<font>font16</font>
 					<aligny>top</aligny>
-					<textcolor>themecolor</textcolor>
+					<textcolor>windowlabel1</textcolor>
 					<label>$INFO[Container(11).ListItem.Title]</label>
 					<wrapmultiline>true</wrapmultiline>
 				</control>
@@ -853,7 +868,7 @@
 						<width>700</width>
 						<height>433</height>
 						<font>font14_textbox</font>
-						<textcolor>grey</textcolor>
+						<textcolor>windowlabel3</textcolor>
 						<label>$INFO[Container(11).ListItem.Plot]</label>
 						<autoscroll delay="8000" time="2000" repeat="10000">true</autoscroll>
 						<visible>!Control.IsVisible(55)</visible>
@@ -863,7 +878,7 @@
 						<width>500</width>
 						<height>433</height>
 						<font>font14_textbox</font>
-						<textcolor>grey</textcolor>
+						<textcolor>windowlabel3</textcolor>
 						<label>$INFO[Container(11).ListItem.Plot]</label>
 						<autoscroll delay="8000" time="2000" repeat="10000">true</autoscroll>
 						<visible>Control.IsVisible(55)</visible>
@@ -885,23 +900,22 @@
 					<height>40</height>
 					<width>715</width>
 					<font>font13</font>
-					<textcolor>grey</textcolor>
-					<label>$LOCALIZE[515]: [COLOR themecolor]$INFO[Container(11).ListItem.Genre][/COLOR]</label>
+					<textcolor>windowlabel3</textcolor>
+					<label>$LOCALIZE[515]: [COLOR windowlabel2]$INFO[Container(11).ListItem.Genre][/COLOR]</label>
 				</control>
 				<control type="image">
 					<top>768</top>
 					<width>715</width>
 					<height>2</height>
-					<texture>new_pvr/osd_line_white.png</texture>
-					<colordiffuse>grey3</colordiffuse>
+					<texture>new_pvr/osd_line_blue.png</texture>
 				</control>
 				<control type="label">
 					<top>778</top>
 					<height>30</height>
 					<width>700</width>
 					<font>font13</font>
-					<textcolor>grey</textcolor>
-					<label>$LOCALIZE[19031]: [COLOR themecolor]$INFO[Container(11).ListItem.NextTitle][/COLOR]</label>
+					<textcolor>windowlabel3</textcolor>
+					<label>$LOCALIZE[19031]: [COLOR windowlabel2]$INFO[Container(11).ListItem.NextTitle][/COLOR]</label>
 				</control>
 				<control type="label">
 					<visible>!String.IsEqual(Container(11).ListItem.NextTitle,)</visible>
@@ -909,7 +923,7 @@
 					<height>30</height>
 					<width>520</width>
 					<font>font13</font>
-					<textcolor>grey</textcolor>
+					<textcolor>windowlabel3</textcolor>
 					<label>$INFO[Container(11).ListItem.NextStartTime] - $INFO[Container(11).ListItem.NextEndTime]</label>
 				</control>
 			</control>
@@ -919,14 +933,14 @@
 			<top>72</top>
 			<width>3</width>
 			<height>855</height>
-			<texture colordiffuse="65ffffff">separator3.png</texture>
+			<texture >separator3.png</texture>
 		</control>
 		<control type="image">
 			<left>1012</left>
 			<top>72</top>
 			<width>3</width>
 			<height>855</height>
-			<texture flipx="true" colordiffuse="65ffffff">separator3.png</texture>
+			<texture flipx="true" >separator3.png</texture>
 		</control>
 		<control type="scrollbar" id="80">
 			<left>998</left>
@@ -934,7 +948,8 @@
 			<width>15</width>
 			<height>855</height>
 			<texturesliderbackground />
-			<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
+			<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+			<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 			<showonepage>false</showonepage>
 			<orientation>vertical</orientation>
 		</control>
@@ -945,7 +960,7 @@
 			<width>900</width>
 			<font>font24_bold</font>
 			<label>$LOCALIZE[14301]: $INFO[Container(11).NumItems]    ՠ   $INFO[Container(11).CurrentPage] / $INFO[Container(11).NumPages]</label>
-			<textcolor>white</textcolor>
+			<textcolor>windowlabel1</textcolor>
 		</control>
 	</include>
 	<include name="ChannelOSDStandard">
@@ -978,7 +993,7 @@
 					<width>120</width>
 					<height>85</height>
 					<font>font45caps_title</font>
-					<textcolor>grey2</textcolor>
+					<textcolor>windowlabelnofocus</textcolor>
 					<selectedcolor>selected</selectedcolor>
 					<align>center</align>
 					<label>[B]$INFO[ListItem.ChannelNumberLabel][/B]</label>
@@ -988,7 +1003,7 @@
 					<width>530</width>
 					<height>60</height>
 					<font>font30</font>
-					<textcolor>grey2</textcolor>
+					<textcolor>windowlabelnofocus</textcolor>
 					<selectedcolor>selected</selectedcolor>
 					<label>$INFO[ListItem.Label]</label>
 				</control>
@@ -998,8 +1013,8 @@
 					<width>530</width>
 					<height>60</height>
 					<font>font15</font>
-					<textcolor>grey3</textcolor>
-					<selectedcolor>grey3</selectedcolor>
+					<textcolor>windowlabelinfonofocus</textcolor>
+					<selectedcolor>windowlabelinfonofocus</selectedcolor>
 					<label>$INFO[ListItem.Title]</label>
 				</control>
 				<control type="progress">
@@ -1008,11 +1023,11 @@
 					<top>84</top>
 					<width>100</width>
 					<height>10</height>
-					<colordiffuse>88FFFFFF</colordiffuse>
+					<!-- <colordiffuse>88FFFFFF</colordiffuse> -->
 					<visible>ListItem.HasEpg</visible>
 					<info>ListItem.Progress</info>
-					<midtexture colordiffuse="themecolor">new_pvr/texturebg_white.png</midtexture>
-					<texturebg border="3,1,3,1" colordiffuse="themecolor">new_pvr/texturebg_border_white.png</texturebg>
+					<midtexture colordiffuse="progressnf">new_pvr/texturebg_white.png</midtexture>
+					<texturebg border="3,1,3,1" colordiffuse="progressnf">new_pvr/texturebg_border_white.png</texturebg>
 				</control>
 				<control type="image">
 					<left>681</left>
@@ -1040,23 +1055,24 @@
 			</itemlayout>
 			<focusedlayout height="108" width="821">
 				<control type="image">
-					<top>60</top>
-					<width>821</width>
-					<height>48</height>
-					<texture border="1">separator2.png</texture>
-				</control>
-				<control type="image">
 					<width>821</width>
 					<height>108</height>
 					<texture border="4">listselect_fo.png</texture>
 					<visible>Control.HasFocus(11)</visible>
 					<include>VisibleFadeAnimation</include>
 				</control>
+				<control type="image">
+					<top>60</top>
+					<width>821</width>
+					<height>48</height>
+					<texture border="1">separator2.png</texture>
+				</control>
 				<control type="label">
 					<width>120</width>
 					<height>85</height>
 					<font>font45caps_title</font>
-					<selectedcolor>white</selectedcolor>
+					<textcolor>windowlabelfocus</textcolor>
+					<selectedcolor>selected</selectedcolor>
 					<align>center</align>
 					<label>[B]$INFO[ListItem.ChannelNumberLabel][/B]</label>
 				</control>
@@ -1065,7 +1081,8 @@
 					<width>530</width>
 					<height>60</height>
 					<font>font30</font>
-					<selectedcolor>white</selectedcolor>
+					<textcolor>windowlabelfocus</textcolor>
+					<selectedcolor>selected</selectedcolor>
 					<label>$INFO[ListItem.Label]</label>
 					<animation effect="fade" start="100" end="70" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(11)">Conditional</animation>
 				</control>
@@ -1075,7 +1092,8 @@
 					<width>530</width>
 					<height>60</height>
 					<font>font15</font>
-					<selectedcolor>white</selectedcolor>
+					<textcolor>windowlabelinfofocus</textcolor>
+					<selectedcolor>windowlabelinfofocus</selectedcolor>
 					<label>$INFO[ListItem.Title]</label>
 					<animation effect="fade" start="100" end="30" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(11)">Conditional</animation>
 				</control>
@@ -1085,11 +1103,11 @@
 					<top>84</top>
 					<width>100</width>
 					<height>10</height>
-					<colordiffuse>88FFFFFF</colordiffuse>
+					<!-- <colordiffuse>88FFFFFF</colordiffuse> -->
 					<visible>ListItem.HasEpg</visible>
 					<info>ListItem.Progress</info>
-					<midtexture colordiffuse="themecolor">new_pvr/texturebg_white.png</midtexture>
-					<texturebg border="3,1,3,1" colordiffuse="themecolor">new_pvr/texturebg_border_white.png</texturebg>
+					<midtexture colordiffuse="progress">new_pvr/texturebg_white.png</midtexture>
+					<texturebg border="3,1,3,1" colordiffuse="progress">new_pvr/texturebg_border_white.png</texturebg>
 				</control>
 				<control type="image">
 					<left>681</left>
@@ -1121,8 +1139,8 @@
 			<height>1080</height>
 			<showonepage>false</showonepage>
 			<texturesliderbackground />
-			<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
-			<texturesliderbarfocus border="1">scrollbar/texturesliderbar2.png</texturesliderbarfocus>
+			<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+			<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 			<onleft>11</onleft>
 			<onright>NextChannelGroup</onright>
 			<ondown>61</ondown>

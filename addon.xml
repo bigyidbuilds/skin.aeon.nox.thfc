@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.aeon.nox.thfc" version="0.0.1" name="Aeon Nox THFC" provider-name="BigYid">
-	<requires>.
+<addon id="skin.aeon.nox.thfc" version="0.0.2" name="Aeon Nox THFC" provider-name="BigYid">
+	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.grab.fanart" version="0.12.8"/>
 		<import addon="script.skinshortcuts" version="0.4.5"/>
@@ -10,77 +10,84 @@
 		<import addon="script.aeon.nox.thfc" version="0.0.1"/>
 		<import addon="resource.images.footballbadges" version="0.0.1"/>
 	</requires>
-	<extension point="xbmc.gui.skin" debugging="true" effectslowdown="0.75">
+	<extension point="xbmc.gui.skin" debugging="false" effectslowdown="0.75">
 		<res width="1920" height="1080" aspect="16:9" default="true" folder="1080i" />
 		<res width="2560" height="1080" aspect="21:9" default="false" folder="1080i" />
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<summary lang="de">Aeon Nox 5: Redux</summary>
-		<summary lang="el">Aeon Nox 5: Redux</summary>
+		<summary lang="de">Aeon Nox 5: THFC</summary>
+		<summary lang="el">Aeon Nox 5: THFC</summary>
 		<summary lang="en_GB">Aeon Nox 5: THFC</summary>
-		<summary lang="en_AU">Aeon Nox 5: Redux</summary>
-		<summary lang="en_NZ">Aeon Nox 5: Redux</summary>
-		<summary lang="en_US">Aeon Nox 5: Redux</summary>
-		<summary lang="es">Aeon Nox 5: Redux</summary>
-		<summary lang="fi">Aeon Nox 5: Redux</summary>
-		<summary lang="fr">Aeon Nox 5 : Redux</summary>
-		<summary lang="fr_CA">Aeon Nox 5 : Redux</summary>
-		<summary lang="gl">Aeon Nox 5: Redux</summary>
-		<summary lang="he">Aeon Nox 5: Redux</summary>
-		<summary lang="hu">Aeon Nox 5: Redux</summary>
-		<summary lang="is">Aeon Nox 5: Redux</summary>
-		<summary lang="it">Aeon Nox 5: Redux</summary>
-		<summary lang="ko">Aeon Nox 5: Redux</summary>
-		<summary lang="lt">Aeon Nox 5: Redux</summary>
-		<summary lang="ms">Aeon Nox 5: Redux</summary>
-		<summary lang="nl">Aeon Nox 5: Redux</summary>
-		<summary lang="no">Aeon Nox 5: Redux</summary>
-		<summary lang="pl">Aeon Nox 5: Redux</summary>
-		<summary lang="pt">Aeon Nox 5: Redux</summary>
-		<summary lang="pt_BR">Aeon Nox 5: Redux</summary>
-		<summary lang="ro">Aeon Nox 5: Reproiectat</summary>
-		<summary lang="ru">Aeon Nox 5: Redux</summary>
-		<summary lang="sk">Aeon Nox 5: Redux</summary>
-		<summary lang="sv">Aeon Nox 5: Redux</summary>
-		<summary lang="th">Aeon Nox 5: Redux</summary>
-		<summary lang="vi">Aeon Nox 5: Redux - Sự trở về</summary>
-		<summary lang="zh">Aeon Nox 5: Redux</summary>
-		<description lang="de">Redux: Komplett neu designed für ein modernes Aussehen und das klassische Aeon-Feeling beizubehalten.</description>
-		<description lang="el">Redux: Πλήρως επανασχεδιασμένο για να προσφέρει μια μοντέρνα αισθητική, διατηρώντας ταυτόχρονα την κλασική ομορφιά του Aeon.</description>
+		<summary lang="en_AU">Aeon Nox 5: THFC</summary>
+		<summary lang="en_NZ">Aeon Nox 5: THFC</summary>
+		<summary lang="en_US">Aeon Nox 5: THFC</summary>
+		<summary lang="es">Aeon Nox 5: THFC</summary>
+		<summary lang="fi">Aeon Nox 5: THFC</summary>
+		<summary lang="fr">Aeon Nox 5: THFC</summary>
+		<summary lang="fr_CA">Aeon Nox 5: THFC</summary>
+		<summary lang="gl">Aeon Nox 5: THFC</summary>
+		<summary lang="he">Aeon Nox 5: THFC</summary>
+		<summary lang="hu">Aeon Nox 5: THFC</summary>
+		<summary lang="is">Aeon Nox 5: THFC</summary>
+		<summary lang="it">Aeon Nox 5: THFC</summary>
+		<summary lang="ko">Aeon Nox 5: THFC</summary>
+		<summary lang="lt">Aeon Nox 5: THFC</summary>
+		<summary lang="ms">Aeon Nox 5: THFC</summary>
+		<summary lang="nl">Aeon Nox 5: THFC</summary>
+		<summary lang="no">Aeon Nox 5: THFC</summary>
+		<summary lang="pl">Aeon Nox 5: THFC</summary>
+		<summary lang="pt">Aeon Nox 5: THFC</summary>
+		<summary lang="pt_BR">Aeon Nox 5: THFC</summary>
+		<summary lang="ro">Aeon Nox 5: THFC</summary>
+		<summary lang="ru">Aeon Nox 5: THFC</summary>
+		<summary lang="sk">Aeon Nox 5: THFC</summary>
+		<summary lang="sv">Aeon Nox 5: THFC</summary>
+		<summary lang="th">Aeon Nox 5: THFC</summary>
+		<summary lang="vi">Aeon Nox 5: THFC</summary>
+		<summary lang="zh">Aeon Nox 5: THFC</summary>
+		<description lang="de">THFC: Überarbeitet für einen Look im Stil von Tottenham Hotspur – bei gleichzeitiger Bewahrung des klassischen Aeon-Gefühls.</description>
+		<description lang="el">THFC: Επανασχεδιασμένο ώστε να προσδίδει την αισθητική της Tottenham Hotspur, διατηρώντας παράλληλα την κλασική αίσθηση Aeon.</description>
 		<description lang="en_GB">THFC: Redesigned to give a Tottenham Hotspur look, while retaining the classic Aeon feel.</description>
-		<description lang="en_AU">Redux: Completely redesigned to create a modern look, while retaining the classic Aeon feel.</description>
-		<description lang="en_NZ">Redux: Completely redesigned to create a modern look, while retaining the classic Aeon feel.</description>
-		<description lang="en_US">Redux: Completely redesigned to create a modern look, while retaining the classic Aeon feel.</description>
-		<description lang="es">Redux: Completamente rediseñado para crear un aspecto moderno, pero conservando el toque clásico Aeon.</description>
-		<description lang="fi">Redux: Täysin uudelleensuunniteltu moderni ulkoasu, kuitenkin tuntuen klassiselta Aeon:lta.</description>
-		<description lang="fr">Redux : complètement revu pour créer une apparence moderne, en gardant l'impression classique d'Aeon.</description>
-		<description lang="fr_CA">Redux : complètement remanié pour créer une apparence moderne, tout en conservant l'esprit classique d'Aeon.</description>
-		<description lang="he">Redux: עיצוב חדש היוצר מראה מודרני אך משמר את ההרגשה של Aeon הקלאסי.</description>
-		<description lang="hr">Redux: Potpuno preoblikovan moderan izgled, uz zadržani klasični Aeon osjećaj.</description>
-		<description lang="hu">Redux: Teljesen áttervezett modern kinézet, de megtartva a klasszikus Aeon érzetet.</description>
-		<description lang="is">Redux: Endurhannað nútímalegt útlit í anda Aeon.</description>
-		<description lang="it">Redux: Completamente ridisegnato per creare un look moderno, mantenendo la consueta qualità Aeon.</description>
-		<description lang="ko">Redux: 고전적인 Aeon 느낌을 유지하면서 현대적인 모습으로 완전히 다시 디자인하여 만들었습니다.</description>
-		<description lang="lt">Redux: pilnai atnaujinta, kad sukurtų modernią išvaizdą, išlaikant klasikinio Aeon pojūtį.</description>
-		<description lang="ms">Redux: Direka semula sepenuhnya untuk hasilkan penampilan modern, tetapi masih mengekalkan penampilan Aeon klasik.</description>
-		<description lang="nl">Redux: Volledig opnieuw ontworpen om een ​​moderne look te creëren, met behoud van het klassieke Aeon gevoel.</description>
-		<description lang="no">Redux: Helt redesignet for å gi deg en moderne utforming, samtidig som man beholder den klassiske Aeon følelsen.</description>
-		<description lang="pl">Redux: Całkowicie przeprojektowana skóra Aeon, o nowoczesnym wyglądzie, zachowując klasyczny układ skóry Aeon.</description>
-		<description lang="pt">Redux: Completamente redesenhado para criar um visual moderno enquanto retém o toque clássico Aeon.</description>
-		<description lang="pt_BR">Redux: Design completamente novo para criar um look moderno, mantendo o feeling do Aeon Clássico.</description>
-		<description lang="ru">Redux: полностью переделенная, модернизированная классическая обложка Aeon.</description>
-		<description lang="sk">Redux: Kompletne prepracovaný dizajn s moderným vzhľadom pri zachovaní klasického štýlu Aeon.</description>
-		<description lang="sv">Redux: Totalt omarbetad för att skapa ett modernt utseende, samtidigt som man behåller den klassiska Aeon-känslan.</description>
-		<description lang="th">Redux: การออกแบบใหม่หมดจด เพื่อสร้างรูปลักษณ์ทันสมัย, ​​ขณะที่ยังคงความรู้สึกคลาสสิคของ Aeon.</description>
-		<description lang="vi">Redux: Thiết kế lại hoàn toàn để tạo nên một phong cách hiện đại, trong khi đó vẫn duy trì một cảm giác Aeon cổ điển.</description>
+		<description lang="en_AU">THFC: Redesigned to give a Tottenham Hotspur look, while retaining the classic Aeon feel.</description>
+		<description lang="en_NZ">THFC: Redesigned to give a Tottenham Hotspur look, while retaining the classic Aeon feel.</description>
+		<description lang="en_US">THFC: Redesigned to give a Tottenham Hotspur look, while retaining the classic Aeon feel.</description>
+		<description lang="es">THFC: Rediseñado para ofrecer una estética del Tottenham Hotspur, conservando a la vez el estilo clásico de Aeon.</description>
+		<description lang="fi">THFC: Uudistettu tuomaan mieleen Tottenham Hotspur – säilyttäen samalla Aeonin klassisen tunnelman.</description>
+		<description lang="fr">THFC : Repensé pour arborer les couleurs de Tottenham Hotspur, tout en conservant l’esprit classique d’Aeon.</description>
+		<description lang="fr_CA">THFC : Repensé pour arborer les couleurs de Tottenham Hotspur, tout en conservant l’esprit classique d’Aeon.</description>
+		<description lang="he">THFC: עוצב מחדש כדי להעניק מראה של טוטנהאם הוטספר, תוך שמירה על התחושה הקלאסית של Aeon.</description>
+		<description lang="hr">THFC: Redizajniran kako bi poprimio izgled Tottenhama Hotspura, uz zadržavanje klasičnog osjećaja serije Aeon.</description>
+		<description lang="hu">THFC: Újratervezve, hogy Tottenham Hotspur-arculatot kapjon, miközben megőrzi a klasszikus Aeon-hangulatot.</description>
+		<description lang="is">THFC: Endurhannað til að fá á sig yfirbragð Tottenham Hotspur, en halda um leið í klassíska Aeon-tilfinninguna.</description>
+		<description lang="it">THFC: riprogettato per richiamare l'estetica del Tottenham Hotspur, pur mantenendo il classico stile Aeon.</description>
+		<description lang="ko">THFC: 토트넘 홋스퍼의 느낌을 담아 새롭게 디자인되었으며, 기존 Aeon 특유의 클래식한 감성은 그대로 유지했습니다.</description>
+		<description lang="lt">THFC: Pertvarkytas taip, kad įgautų „Tottenham Hotspur“ išvaizdą, kartu išlaikant klasikinį „Aeon“ pojūtį.</description>
+		<description lang="ms">THFC: Direka bentuk semula untuk menampilkan gaya Tottenham Hotspur, sambil mengekalkan nuansa klasik Aeon.</description>
+		<description lang="nl">THFC: Opnieuw ontworpen voor een uitstraling die past bij Tottenham Hotspur, met behoud van het klassieke Aeon-gevoel.</description>
+		<description lang="no">THFC: Omarbeidet for å gi et Tottenham Hotspur-uttrykk, samtidig som den klassiske Aeon-følelsen er bevart.</description>
+		<description lang="pl">THFC: Przeprojektowany tak, aby nawiązywał do estetyki Tottenham Hotspur, przy jednoczesnym zachowaniu klasycznego charakteru Aeon.</description>
+		<description lang="pt">THFC: Redesenhado para apresentar o visual do Tottenham Hotspur, mantendo, simultaneamente, a essência clássica da Aeon.</description>
+		<description lang="pt_BR">THFC: Reprojetado para apresentar o visual do Tottenham Hotspur, mantendo, ao mesmo tempo, a essência clássica da Aeon.</description>
+		<description lang="ru">THFC: обновлен в стиле «Тоттенхэм Хотспур» с сохранением классической атмосферы Aeon.</description>
+		<description lang="sk">THFC: Prepracovaný tak, aby získal vzhľad Tottenhamu Hotspur, pričom si zachováva klasický charakter Aeon.</description>
+		<description lang="sv">THFC: Herontworpe um ‘n Tottenham Hotspur-look te geve, onderwieles dat ‘t klassieke Aeon-gevoel behoudt.</description>
+		<description lang="th">THFC: ปรับโฉมใหม่ให้มีกลิ่นอายของทอตแนมฮอตสเปอร์ โดยยังคงความรู้สึกคลาสสิกในแบบ Aeon เอาไว้</description>
+		<description lang="vi">THFC: Được thiết kế lại để mang diện mạo của Tottenham Hotspur, đồng thời vẫn giữ trọn cảm giác cổ điển đặc trưng của Aeon.</description>
 		<disclaimer lang="en_GB">Mouse control is supported, althoug not recommended. It may not work correctly in all cases.</disclaimer>
 		<platform>all</platform>
 		<license>CC BY-NC-SA 4.0</license>
 		<forum></forum>
-		<website>https://github.com/</website>
+		<website>https://github.com/bigyidbuilds/skin.aeon.nox.thfc</website>
 		<email></email>
-		<source>https://github.com/</source>
-		<news></news>
+		<source>https://github.com/bigyidbuilds/skin.aeon.nox.thfc</source>
+		<news>v0.0.1 (17/10/2026)
+			[new]   Initial release
+			[fix]   None
+			v0.0.2(18/10/2026)
+			[new]   Added DialogVideoManager.xml for windows WINDOW_DIALOG_MANAGE_VIDEO_VERSIONS, WINDOW_DIALOG_MANAGE_VIDEO_EXTRAS
+					Updated Default icons to THFC themed 
+			[fix]
+		</news>
 		<assets>
 			<icon>resources/icon.png</icon>
 			<fanart>resources/fanart.jpg</fanart>

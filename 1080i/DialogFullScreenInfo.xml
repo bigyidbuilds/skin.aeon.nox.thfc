@@ -471,8 +471,7 @@
 				<control type="image">
 					<width>1809</width>
 					<height>2</height>
-					<texture>new_pvr/osd_line_white.png</texture>
-					<colordiffuse>themecolor</colordiffuse>
+					<texture>new_pvr/osd_line_blue.png</texture>
 				</control>
 				<control type="label">
 					<width>1000</width>
@@ -554,7 +553,7 @@
 				<control type="image">
 					<width>1809</width>
 					<height>2</height>
-					<texture>new_pvr/osd_line_white.png</texture>
+					<texture>new_pvr/osd_line_blue.png</texture>
 					<colordiffuse>themecolor</colordiffuse>
 				</control>
 				<control type="label">

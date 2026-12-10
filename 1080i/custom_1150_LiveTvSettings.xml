@@ -33,8 +33,8 @@
 			<width>10</width>
 			<height>574</height>
 			<texturesliderbackground />
-			<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
-			<texturesliderbarfocus border="1">scrollbar/texturesliderbar2.png</texturesliderbarfocus>
+			<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+			<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 			<onleft>90502</onleft>
 			<onright>90501</onright>
 			<showonepage>false</showonepage>
@@ -71,13 +71,14 @@
 					<textoffsetx>15</textoffsetx>
 					<font>font13_title</font>
 					<label>$LOCALIZE[31128]</label>
-					<textcolor>themecolor</textcolor>
+					<textcolor>labelheader</textcolor>
 				</control>
 				<control type="radiobutton" id="326">
 					<label>$LOCALIZE[31130]</label>
 					<width>700</width>
 					<onclick>Skin.ToggleSetting(alternatetvosd)</onclick>
 					<selected>Skin.HasSetting(alternatetvosd)</selected>
+					<include>DialogListButton</include>
 				</control>
 				<!-- <control type="radiobutton" id="327">
 					<label>Switch places for progressbar & icon</label>
@@ -93,20 +94,22 @@
 					<textoffsetx>15</textoffsetx>
 					<font>font13_title</font>
 					<label>$LOCALIZE[31131]</label>
-					<textcolor>themecolor</textcolor>
+					<textcolor>labelheader</textcolor>
 				</control>
 				<control type="button" id="328">
 					<description>Epg timeline channel list</description>
 					<width>700</width>
 					<label>$LOCALIZE[31133]</label>
-					<label2>[COLOR labelheader]$VAR[GuideChannelListTypeOptionsLabelVar][/COLOR]</label2>
+					<include>DialogListButton</include>
+					<label2>[COLOR selected]$VAR[GuideChannelListTypeOptionsLabelVar][/COLOR]</label2>
 					<onclick>$VAR[GuideChannelListTypeOptionsClickVar]</onclick>
 				</control>
 				<control type="button" id="329">
 					<description>Epg timeline view type</description>
 					<width>700</width>
 					<label>$LOCALIZE[31134]</label>
-					<label2>[COLOR labelheader]$VAR[GuideTimelineViewTypeOptionsLabelVar][/COLOR]</label2>
+					<include>DialogListButton</include>
+					<label2>[COLOR selected]$VAR[GuideTimelineViewTypeOptionsLabelVar][/COLOR]</label2>
 					<onclick>$VAR[GuideTimelineViewOptionsClickVar]</onclick>
 				</control>
 				
@@ -117,29 +120,33 @@
 					<textoffsetx>15</textoffsetx>
 					<font>font13_title</font>
 					<label>$LOCALIZE[31135]</label>
-					<textcolor>themecolor</textcolor>
+					<textcolor>labelheader</textcolor>
 				</control>
 				<control type="button" id="401">
 					<description>Infobar types</description>
 					<width>700</width>
 					<label>$LOCALIZE[31136]</label>
 					<label2>[COLOR selected]$VAR[LiveTvInfobarTypeOptionsLabelVar][/COLOR]</label2>
+					<include>DialogListButton</include>
 					<onclick>$VAR[LiveTvInfobarTypeOptionsClickVar]</onclick>
 				</control>
 				<control type="radiobutton" id="406">
 					<label>$LOCALIZE[31137]</label>
+					<include>DialogListButton</include>
 					<onclick>Skin.ToggleSetting(infobar_hidetencrypt)</onclick>
 					<selected>Skin.HasSetting(infobar_hidetencrypt)</selected>
 					<width>700</width>
 				</control>
 				<control type="radiobutton" id="407">
 					<label>$LOCALIZE[31138]</label>
+					<include>DialogListButton</include>
 					<onclick>Skin.ToggleSetting(infobar_hidetuners)</onclick>
 					<selected>Skin.HasSetting(infobar_hidetuners)</selected>
 					<width>700</width>
 				</control>
 				<control type="radiobutton" id="408">
 					<label>$LOCALIZE[31139]</label>
+					<include>DialogListButton</include>
 					<onclick>Skin.ToggleSetting(infobar_hidesignalinfo)</onclick>
 					<selected>Skin.HasSetting(infobar_hidesignalinfo)</selected>
 					<width>700</width>
@@ -152,28 +159,32 @@
 					<textoffsetx>15</textoffsetx>
 					<font>font13_title</font>
 					<label>$LOCALIZE[31140]</label>
-					<textcolor>themecolor</textcolor>
+					<textcolor>labelheader</textcolor>
 				</control>
 				<control type="radiobutton" id="402">
 					<label>$LOCALIZE[31141]</label>
+					<include>DialogListButton</include>
 					<onclick>Skin.ToggleSetting(sideblade_hideepgtimeline)</onclick>
 					<selected>Skin.HasSetting(sideblade_hideepgtimeline)</selected>
 					<width>700</width>
 				</control>
 				<control type="radiobutton" id="403">
 					<label>$LOCALIZE[31143]</label>
+					<include>DialogListButton</include>
 					<onclick>Skin.ToggleSetting(sideblade_hiderecordings)</onclick>
 					<selected>Skin.HasSetting(sideblade_hiderecordings)</selected>
 					<width>700</width>
 				</control>
 				<control type="radiobutton" id="404">
 					<label>$LOCALIZE[31144]</label>
+					<include>DialogListButton</include>
 					<onclick>Skin.ToggleSetting(sideblade_hidetimer)</onclick>
 					<selected>Skin.HasSetting(sideblade_hidetimer)</selected>
 					<width>700</width>
 				</control>
 				<control type="radiobutton" id="405">
 					<label>$LOCALIZE[31145]</label>
+					<include>DialogListButton</include>
 					<onclick>Skin.ToggleSetting(sideblade_hidesearch)</onclick>
 					<selected>Skin.HasSetting(sideblade_hidesearch)</selected>
 					<width>700</width>
@@ -193,19 +204,20 @@
 				<height>258</height>
 				<texture border="5">dialogs/default/inner.png</texture>
 			</control>
-			<control type="image">
+			<!-- <control type="image">
 				<left>-1</left>
 				<top>261</top>
 				<width>258</width>
 				<height>311</height>
 				<texture border="5">dialogs/default/inner.png</texture>
-			</control>
+			</control> -->
 			<control type="button" id="90502">
 				<left>1</left>
 				<top>512</top>
 				<description>OK Button</description>
 				<width>254</width>
 				<label>190</label>
+				<include>DialogButton</include>
 				<onclick>Dialog.Close(1129)</onclick>
 				<onclick>ReloadSkin()</onclick>
 				<onleft>90501</onleft>

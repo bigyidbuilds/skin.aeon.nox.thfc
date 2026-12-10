@@ -43,6 +43,7 @@
 			<onup>27</onup>
 			<ondown>10</ondown>
 			<hinttext>19001</hinttext>
+			<include>DialogListButton</include>
 		</control>
 		<control type="grouplist" id="9000">
 			<description>control area</description>
@@ -59,81 +60,97 @@
 				<description>Include Description</description>
 				<width>1138</width>
 				<label>19134</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="radiobutton" id="11">
 				<description>Case Sensitive</description>
 				<width>1138</width>
 				<label>19135</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="edit" id="14">
 				<description>Start Date</description>
 				<width>1138</width>
 				<label>19128</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="edit" id="15">
 				<description>Stop Date</description>
 				<width>1138</width>
 				<label>19129</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="spincontrolex" id="18">
 				<description>Genre</description>
 				<width>1138</width>
 				<label>515</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="radiobutton" id="20">
 				<description>Include unknown Genres</description>
 				<width>1138</width>
 				<label>19132</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="radiobutton" id="22">
 				<description>FTA only</description>
 				<width>1138</width>
 				<label>19123</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="radiobutton" id="24">
 				<description>Ignore Timers</description>
 				<width>1138</width>
 				<label>19124</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="spincontrolex" id="12">
 				<description>Min Duration</description>
 				<width>1138</width>
 				<label>19130</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="spincontrolex" id="13">
 				<description>Max Duration</description>
 				<width>1138</width>
 				<label>19131</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="edit" id="16">
 				<description>Start time</description>
 				<width>1138</width>
 				<label>19126</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="edit" id="17">
 				<description>Stop time</description>
 				<width>1138</width>
 				<label>19127</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="radiobutton" id="19">
 				<description>avoid repeats</description>
 				<width>1138</width>
 				<label>19121</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="spincontrolex" id="21">
 				<description>Groups</description>
 				<width>1138</width>
 				<label>19141</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="spincontrolex" id="23">
 				<description>Channels</description>
 				<width>1138</width>
 				<label>19148</label>
+				<include>DialogListButton</include>
 			</control>
 			<control type="radiobutton" id="27">
 				<description>Ignore Recordings</description>
 				<width>1138</width>
 				<label>19125</label>
+				<include>DialogListButton</include>
 			</control>
 		</control>
 		<control type="scrollbar" id="6">
@@ -142,8 +159,8 @@
 			<width>8</width>
 			<height>480</height>
 			<texturesliderbackground />
-			<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
-			<texturesliderbarfocus border="1">scrollbar/texturesliderbar2.png</texturesliderbarfocus>
+			<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+			<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 			<onleft>9000</onleft>
 			<onright>9001</onright>
 			<showonepage>false</showonepage>
@@ -153,13 +170,6 @@
 		<control type="group">
 			<left>1182</left>
 			<top>88</top>
-			<control type="image">
-				<left>-1</left>
-				<top>-2</top>
-				<width>312</width>
-				<height>542</height>
-				<texture border="5">dialogs/default/inner.png</texture>
-			</control>
 			<control type="grouplist" id="9001">
 				<onup>9001</onup>
 				<onleft>6</onleft>
@@ -169,16 +179,19 @@
 					<description>Defaults Button</description>
 					<width>310</width>
 					<label>409</label>
+					<include>DialogButton</include>
 				</control>
 				<control type="button" id="25">
 					<description>Cancel Button</description>
 					<width>310</width>
 					<label>222</label>
+					<include>DialogButton</include>
 				</control>
 				<control type="button" id="26">
 					<description>Search Button</description>
 					<width>310</width>
 					<label>137</label>
+					<include>DialogButton</include>
 				</control>
 			</control>
 		</control>

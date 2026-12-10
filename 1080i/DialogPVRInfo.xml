@@ -57,7 +57,7 @@
 							<width>738</width>
 							<height>38</height>
 							<font>font14</font>
-							<textcolor>grey</textcolor>
+							<textcolor>dialoglabelfocus</textcolor>
 							<selectedcolor>selected</selectedcolor>
 							<label>$INFO[ListItem.Label]</label>
 							<textoffsetx>15</textoffsetx>
@@ -79,19 +79,19 @@
 							<height>60</height>
 							<texture border="1">separator2.png</texture>
 						</control>
-						<control type="image">
+						<!-- <control type="image">
 							<width>738</width>
 							<height>90</height>
 							<texture border="4">listselect_fo.png</texture>
 							<visible>Control.HasFocus(9002)</visible>
 							<include>VisibleFadeAnimation</include>
-						</control>
+						</control> -->
 						<control type="label">
 							<top>45</top>
 							<width>738</width>
 							<height>38</height>
 							<font>font14</font>
-							<textcolor>white</textcolor>
+							<textcolor>dialoglabelfocus</textcolor>
 							<selectedcolor>selected</selectedcolor>
 							<label>$INFO[ListItem.Label]</label>
 							<animation effect="fade" start="100" end="70" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(9002)">Conditional</animation>
@@ -101,7 +101,7 @@
 							<width>738</width>
 							<height>45</height>
 							<font>font14</font>
-							<textcolor>white</textcolor>
+							<textcolor>labelheader</textcolor>
 							<selectedcolor>selected</selectedcolor>
 							<label>$INFO[ListItem.Label2]</label>
 							<animation effect="fade" start="100" end="70" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(9002)">Conditional</animation>
@@ -142,8 +142,8 @@
 					<height>242</height>
 					<font>font14_textbox</font>
 					<align>justify</align>
-					<textcolor>grey</textcolor>
-					<shadowcolor>shadow</shadowcolor>
+					<textcolor>dialoglabelfocus</textcolor>
+					<!-- <shadowcolor>shadow</shadowcolor> -->
 					<pagecontrol>60</pagecontrol>
 					<autoscroll time="3000" delay="4000" repeat="5000">Skin.HasSetting(Enable.AutoScroll) + !Control.HasFocus(60)</autoscroll>
 					<label fallback="161">$INFO[ListItem.Plot]</label>
@@ -158,8 +158,8 @@
 					<onleft>9001</onleft>
 					<onright>9001</onright>
 					<texturesliderbackground />
-					<texturesliderbar colordiffuse="55ffffff" border="1">scrollbar/texturesliderbar2.png</texturesliderbar>
-					<texturesliderbarfocus border="1">scrollbar/texturesliderbar2.png</texturesliderbarfocus>
+					<texturesliderbar colordiffuse="slidernofocus" border="1">scrollbar/texturesliderbar2_75.png</texturesliderbar>
+					<texturesliderbarfocus colordiffuse="sliderfocus" border="1">scrollbar/texturesliderbar2_100.png</texturesliderbarfocus>
 					<showonepage>false</showonepage>
 					<orientation>vertical</orientation>
 				</control>
@@ -167,13 +167,6 @@
 				<control type="group">
 					<left>782</left>
 					<top>88</top>
-					<control type="image">
-						<left>-1</left>
-						<top>-2</top>
-						<width>312</width>
-						<height>632</height>
-						<texture border="5">dialogs/default/inner.png</texture>
-					</control>
 					<control type="grouplist" id="9001">
 						<onup>9001</onup>
 						<onleft>60</onleft>
@@ -192,26 +185,31 @@
 							<width>310</width>
 							<label>19061</label>
 							<height>60</height>
+							<include>DialogButton</include>
 						</control>
 						<control type="button" id="5">
 							<description>Switch to Channel</description>
 							<width>310</width>
 							<label>19165</label>
+							<include>DialogButton</include>
 						</control>
 						<control type="button" id="6">
 							<description>Record</description>
 							<width>310</width>
 							<label />
+							<include>DialogButton</include>
 						</control>
 						<control type="button" id="8">
 							<description>Play recording</description>
 							<width>310</width>
 							<label>19687</label>
+							<include>DialogButton</include>
 						</control>
 						<control type="button" id="7">
 							<description>OK</description>
 							<width>310</width>
 							<label>186</label>
+							<include>DialogButton</include>
 						</control>
 					</control>
 				</control>

@@ -165,7 +165,7 @@
 					<textoffsetx>15</textoffsetx>
 					<font>font13_title</font>
 					<label>31006</label>
-					<textcolor>themecolor</textcolor>
+					<textcolor>windowlabel3</textcolor>
 				</control>
 				<control type="button" id="28">
 					<description>Channel Groups</description>
@@ -221,7 +221,7 @@
 					<include>ButtonCommonValues</include>
 					<label>31039</label>
 					<enable>no</enable>
-					<disabledcolor>themecolor</disabledcolor>
+					<disabledcolor>windowlabel3</disabledcolor>
 				</control>
 				<control type="button" id="100">
 					<description>Channels</description>
@@ -284,7 +284,7 @@
 					<include>ButtonCommonValues</include>
 					<label>31026</label>
 					<enable>no</enable>
-					<disabledcolor>themecolor</disabledcolor>
+					<disabledcolor>windowlabel3</disabledcolor>
 				</control>
 				<control type="button" id="330">
 					<description>Settings</description>
